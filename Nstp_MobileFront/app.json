@@ -1,0 +1,100 @@
+{
+  "expo": {
+    "name": "nstp-mobile",
+    "slug": "nstp-mobile",
+    "owner": "nstp-team",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/nstpLogo.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/nstpLogo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*",
+      "assets/**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "Allow NSTP App to access your camera for face recognition attendance.",
+        "NSLocationWhenInUseUsageDescription": "Allow NSTP App to access your location to verify attendance during activities.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "Allow NSTP App to track your location in the background to confirm continuous geofence attendance.",
+        "NSLocationAlwaysUsageDescription": "Allow NSTP App to track your location in the background for automated attendance verification.",
+        "UIBackgroundModes": [
+          "location",
+          "fetch"
+        ]
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/nstpLogo.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "minSdkVersion": 26,
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_BACKGROUND_LOCATION",
+        "android.permission.FOREGROUND_SERVICE",
+        "android.permission.FOREGROUND_SERVICE_LOCATION",
+        "android.permission.VIBRATE",
+        "android.permission.RECORD_AUDIO"
+      ],
+      "package": "com.anonymous.nstpmobile"
+    },
+    "web": {
+      "favicon": "./assets/nstpLogo.png"
+    },
+    "plugins": [
+      "expo-secure-store",
+      "@maplibre/maplibre-react-native",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "minSdkVersion": 26,
+            "compileSdkVersion": 36,
+            "targetSdkVersion": 36,
+            "buildToolsVersion": "36.0.0"
+          },
+          "ios": {
+            "deploymentTarget": "15.1"
+          }
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow NSTP App to access your photos for document uploads."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow NSTP App to track your location for continuous background attendance checks.",
+          "locationAlwaysPermission": "Allow NSTP App to access location in background.",
+          "locationWhenInUsePermission": "Allow NSTP App to check your location for attendance logging.",
+          "isAndroidBackgroundLocationEnabled": true,
+          "isAndroidForegroundServiceEnabled": true
+        }
+      ],
+      "@react-native-community/datetimepicker",
+      "react-native-fast-tflite",
+      "expo-font",
+      "expo-asset"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "d6af37d5-cfd0-4ed4-8967-c647dccdbcc5"
+      }
+    }
+  }
+}

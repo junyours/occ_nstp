@@ -1,0 +1,86 @@
+# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+
+# dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro
+.metro-health-check*
+
+# debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
+.DS_Store
+*.pem
+
+# local env files
+.env*.local
+
+# typescript
+*.tsbuildinfo
+
+# generated native folders
+/ios
+/android
+
+
+# Local environments, credentials and private runtime data
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+auth.json
+**/auth.json
+*.sqlite
+*.sqlite-*
+*.sql
+*.dump
+*.bak
+*.zip
+*.tar
+*.gz
+*.jks
+*.keystore
+*.p12
+*.p8
+*.pem
+*.key
+credentials.json
+service-account*.json
+**/backups/
+**/uploads/
+/public/storage/**
+!/public/storage/.gitignore
+/storage/app/**
+!/storage/app/**/
+!/storage/app/**/.gitignore
+/storage/framework/**
+!/storage/framework/**/
+!/storage/framework/**/.gitignore
+/storage/logs/**
+!/storage/logs/.gitignore
+/bootstrap/cache/**
+!/bootstrap/cache/.gitignore
+/create_demo_accounts.php
+/reset_passwords.php
+/check_users.php
+/database/seeders/DatabaseSeeders.php
