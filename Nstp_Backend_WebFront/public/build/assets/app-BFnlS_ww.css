@@ -1677,6 +1677,10 @@
     max-height: calc(90vh - 80px);
   }
 
+  .min-h-11 {
+    min-height: calc(var(--spacing) * 11);
+  }
+
   .min-h-\[60px\] {
     min-height: 60px;
   }
@@ -3474,6 +3478,10 @@
     letter-spacing: var(--tracking-widest);
   }
 
+  .text-balance {
+    text-wrap: balance;
+  }
+
   .break-words {
     overflow-wrap: break-word;
   }
@@ -3844,6 +3852,10 @@
 
   .underline {
     text-decoration-line: underline;
+  }
+
+  .underline-offset-4 {
+    text-underline-offset: 4px;
   }
 
   .accent-gold-500 {
@@ -4382,6 +4394,19 @@
     outline-style: none;
   }
 
+  .focus-visible\:outline-2:focus-visible {
+    outline-style: var(--tw-outline-style);
+    outline-width: 2px;
+  }
+
+  .focus-visible\:outline-offset-2:focus-visible {
+    outline-offset: 2px;
+  }
+
+  .focus-visible\:outline-navy-600:focus-visible {
+    outline-color: var(--color-navy-600);
+  }
+
   .active\:bg-gray-100:active {
     background-color: var(--color-gray-100);
   }
@@ -4461,6 +4486,10 @@
 
     .sm\:gap-2 {
       gap: calc(var(--spacing) * 2);
+    }
+
+    .sm\:px-3 {
+      padding-inline: calc(var(--spacing) * 3);
     }
   }
 

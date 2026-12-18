@@ -51563,7 +51563,7 @@ const Login = () => {
           ] }) })
         ] })
       ] }),
-      /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "p-8 md:p-10 flex flex-col justify-center overflow-y-auto max-h-[90vh]", children: /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "w-full max-w-sm mx-auto", children: [
+      /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "p-8 md:p-10 flex flex-col justify-center", children: /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "w-full max-w-sm mx-auto", children: [
         /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "mb-6", children: [
           /* @__PURE__ */ jsxRuntimeExports.jsx("h2", { className: "text-2xl font-bold text-navy-900", children: "Welcome Back" }),
           /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "text-sm text-slate-500", children: "Sign in to your account to continue" })
@@ -51675,10 +51675,26 @@ const Login = () => {
           ),
           /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "mt-2 text-[11px] text-slate-400 text-center", children: "Faculty: sign in with your SIS-OCC account." })
         ] }),
-        /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "mt-8 pt-6 border-t border-slate-200 text-center", children: /* @__PURE__ */ jsxRuntimeExports.jsxs("p", { className: "text-xs text-slate-500 leading-relaxed", children: [
-          /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "block", children: "Web access is for admin and faculty accounts." }),
-          /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "block text-slate-400 text-[11px] mt-1", children: "Students should sign in from the mobile app." })
-        ] }) })
+        /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "mt-5 pt-4 border-t border-slate-200 text-center", children: [
+          /* @__PURE__ */ jsxRuntimeExports.jsxs("p", { className: "text-xs text-slate-500 leading-relaxed", children: [
+            /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "block", children: "Web access is for admin and faculty accounts." }),
+            /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "block mt-1", children: "Students sign in through the mobile app." })
+          ] }),
+          /* @__PURE__ */ jsxRuntimeExports.jsxs(
+            "a",
+            {
+              href: "https://expo.dev/accounts/nstp-team/projects/nstp-mobile/builds/be35627d-3d18-495c-8a19-65b52373190d",
+              target: "_blank",
+              rel: "noopener noreferrer",
+              className: "mt-1 inline-flex min-h-11 items-center justify-center gap-2 rounded-lg px-1 sm:px-3 text-sm font-semibold text-navy-600 hover:bg-gold-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy-600",
+              children: [
+                /* @__PURE__ */ jsxRuntimeExports.jsx("i", { className: "fas fa-download", "aria-hidden": "true" }),
+                /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "text-balance underline underline-offset-4", children: "Download NSTP for Android (APK)" }),
+                /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "sr-only", children: " (opens in a new tab)" })
+              ]
+            }
+          )
+        ] })
       ] }) })
     ] })
   ] });
@@ -52207,4 +52223,4 @@ startSyncEngine();
 ReactDOM.createRoot(document.getElementById("root")).render(
   /* @__PURE__ */ jsxRuntimeExports.jsx(React.StrictMode, { children: /* @__PURE__ */ jsxRuntimeExports.jsx(App, {}) })
 );
-//# sourceMappingURL=main-D23nAI44.js.map
+//# sourceMappingURL=main-ieAFAjBr.js.map

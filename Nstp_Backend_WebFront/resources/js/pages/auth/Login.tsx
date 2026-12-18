@@ -178,7 +178,7 @@ const Login: React.FC = () => {
         {/* ============================================================ */}
         {/* RIGHT PANEL — Login Form */}
         {/* ============================================================ */}
-        <div className="p-8 md:p-10 flex flex-col justify-center overflow-y-auto max-h-[90vh]">
+        <div className="p-8 md:p-10 flex flex-col justify-center">
           <div className="w-full max-w-sm mx-auto">
             <div className="mb-6">
               <h2 className="text-2xl font-bold text-navy-900">Welcome Back</h2>
@@ -286,15 +286,27 @@ const Login: React.FC = () => {
               </p>
             </div>
 
-            <div className="mt-8 pt-6 border-t border-slate-200 text-center">
+            <div className="mt-5 pt-4 border-t border-slate-200 text-center">
               <p className="text-xs text-slate-500 leading-relaxed">
                 <span className="block">
                   Web access is for admin and faculty accounts.
                 </span>
-                <span className="block text-slate-400 text-[11px] mt-1">
-                  Students should sign in from the mobile app.
+                <span className="block mt-1">
+                  Students sign in through the mobile app.
                 </span>
               </p>
+              <a
+                href="https://expo.dev/accounts/nstp-team/projects/nstp-mobile/builds/be35627d-3d18-495c-8a19-65b52373190d"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-1 inline-flex min-h-11 items-center justify-center gap-2 rounded-lg px-1 sm:px-3 text-sm font-semibold text-navy-600 hover:bg-gold-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy-600"
+              >
+                <i className="fas fa-download" aria-hidden="true" />
+                <span className="text-balance underline underline-offset-4">
+                  Download NSTP for Android (APK)
+                </span>
+                <span className="sr-only"> (opens in a new tab)</span>
+              </a>
             </div>
           </div>
         </div>

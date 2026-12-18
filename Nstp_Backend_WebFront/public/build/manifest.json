@@ -380,7 +380,7 @@
     "isDynamicEntry": true
   },
   "resources/css/app.css": {
-    "file": "assets/app-YwpRYLjn.css",
+    "file": "assets/app-BFnlS_ww.css",
     "src": "resources/css/app.css",
     "isEntry": true,
     "name": "app",
@@ -399,7 +399,7 @@
     "isDynamicEntry": true
   },
   "resources/js/main.tsx": {
-    "file": "assets/main-D23nAI44.js",
+    "file": "assets/main-ieAFAjBr.js",
     "name": "main",
     "src": "resources/js/main.tsx",
     "isEntry": true,
